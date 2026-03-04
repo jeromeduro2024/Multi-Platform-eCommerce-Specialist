@@ -77,6 +77,7 @@ To help sellers:
 Open to long-term collaborations with serious eCommerce sellers.
 
 Upwork: https://www.upwork.com/freelancers/~0195b5d20cf82321e2?mp_source=share
+
 Email: jerome.duro2024@gmail.com
 
 ---
